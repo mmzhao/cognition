@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+
+# Local environment (commit .env.example instead)
+.env
+.env.local
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
